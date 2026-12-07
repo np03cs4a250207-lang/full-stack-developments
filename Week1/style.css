@@ -1,0 +1,134 @@
+*{
+	margin: 0;
+	box-sizing: border-box;
+ 
+}
+.body-container{
+	display: flex;
+	min-height: 100vh;
+
+  min-height: 100vh;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(255,248,236,.36) 0%, rgba(255,246,232,.22) 44%, rgba(10,23,20,.60) 100%),
+    url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2400&q=90") center 54% / cover no-repeat;
+
+}
+
+.header-container{
+	margin: 10px;
+	padding: 25px;
+	font-family: sans-serif;
+	color: lightgray;
+	border-radius: 10px;
+	background-color: black;
+	align-self: stretch
+}
+
+.main-container{
+	display: flex;
+	justify-content: space-between;
+	margin: 20px;
+	width: 100%;
+
+}
+
+.nav-container{
+	margin-top:0.1rem;
+	background-color: seagreen;
+
+}
+.nav-links{
+	display: flex;
+  justify-content: flex-start; /* Aligns items to the left */
+  align-items: center;           /* Vertically centers items */
+  gap: 10px;                     /* Adds space between links */
+  padding: 15px 30px
+
+}
+
+.content-container{
+	margin-top: 1.2rem;
+}
+
+.main-schedule-container{
+	background-color: white;
+	padding: 10px;
+	border-radius: 10px;
+}
+
+.main-content-container{
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.course-content-container{
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.course-container{
+	display: flex;
+	gap: 10px;
+
+}
+
+.links{
+	list-style: none ;
+	cursor: pointer;
+	color: lightgray;
+	text-decoration: none;
+	padding: 10px 20px;
+}
+
+.links:hover{
+	background-color: greenyellow;
+	border-radius:  10px;
+	color: black;
+}
+
+.course-details{
+	border-radius: 10px;
+	padding: 10px;
+	background-color: whitesmoke;
+}
+
+
+.schedule-container{
+	display: flex;
+	justify-content: space-between;
+}
+
+.side-container{
+	display: flex;
+	flex-direction: column;
+	gap: 1.5rem;
+}
+
+.main-taking-container{
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.course-taking-container{
+	display: flex;
+	background-color: white;
+	justify-content: space-evenly;
+	align-items: center;
+	padding: 10px;
+	border-radius: 10px;
+}
+
+.side-content-container{
+	background-color: white;
+	padding: 10px;
+	border-radius: 10px;
+}
+
